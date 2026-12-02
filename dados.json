@@ -1,0 +1,994 @@
+{
+ "atualizado": "30/11/2026",
+ "hoje": "30/11/2026",
+ "obra": {
+  "saudacao": "Olá, Ana e Pedro",
+  "nome": "casa nova (exemplo)",
+  "inicio": "01/06/2026",
+  "entrega": "30/04/2027"
+ },
+ "avanco": {
+  "real": 58,
+  "previsto": 56,
+  "prontos": 24,
+  "total": 37
+ },
+ "aviso_mat": "Para o piso da casa, que começa em 04/01, falta comprar o porcelanato 120 × 120 (165 m²) e os rodapés. Comprem com uns dias de folga: porcelanato grande costuma demorar para chegar.",
+ "quinzena": {
+  "periodo": "23/11 a 04/12",
+  "estado": "em andamento"
+ },
+ "relatorios": [
+  {
+   "n": 12,
+   "periodo": "09/11 a 20/11",
+   "url": "docs/rdo-exemplo.pdf",
+   "sai": "20/11"
+  },
+  {
+   "n": 13,
+   "periodo": "23/11 a 04/12",
+   "url": "",
+   "sai": "04/12"
+  }
+ ],
+ "fotos": [
+  {
+   "url": "fotos/beiral-laje.jpg",
+   "legenda": "Beirais da laje e reboco do 2º piso",
+   "data": "04/09",
+   "etapa": "Laje do 2º piso"
+  },
+  {
+   "url": "fotos/a-reboco-fachada.jpg",
+   "legenda": "Reboco da fachada e plaquetas de tijolo",
+   "data": "20/11",
+   "etapa": "Reboco"
+  },
+  {
+   "url": "fotos/banheiro-porcelanato.jpg",
+   "legenda": "Porcelanato grande no banheiro social, com niveladores",
+   "data": "26/11",
+   "etapa": "Revestimentos"
+  },
+  {
+   "url": "fotos/banheiro-porcelanato-verde.jpg",
+   "legenda": "Parede de destaque no banheiro da suíte",
+   "data": "27/11",
+   "etapa": "Revestimentos"
+  },
+  {
+   "url": "fotos/area-gourmet.jpg",
+   "legenda": "Exemplo do que vem: área gourmet com tijolo à vista",
+   "data": "30/11",
+   "etapa": "Revestimentos"
+  }
+ ],
+ "contrato": 168000,
+ "sem": [
+  [
+   "05/06/2026",
+   1,
+   1
+  ],
+  [
+   "19/06/2026",
+   3,
+   3
+  ],
+  [
+   "03/07/2026",
+   6,
+   7
+  ],
+  [
+   "17/07/2026",
+   9,
+   10
+  ],
+  [
+   "31/07/2026",
+   13,
+   14
+  ],
+  [
+   "14/08/2026",
+   17,
+   19
+  ],
+  [
+   "28/08/2026",
+   21,
+   23
+  ],
+  [
+   "11/09/2026",
+   26,
+   28
+  ],
+  [
+   "25/09/2026",
+   31,
+   33
+  ],
+  [
+   "09/10/2026",
+   36,
+   38
+  ],
+  [
+   "23/10/2026",
+   41,
+   43
+  ],
+  [
+   "06/11/2026",
+   47,
+   49
+  ],
+  [
+   "20/11/2026",
+   52,
+   55
+  ],
+  [
+   "04/12/2026",
+   57
+  ],
+  [
+   "18/12/2026",
+   63
+  ],
+  [
+   "01/01/2027",
+   68
+  ],
+  [
+   "15/01/2027",
+   73
+  ],
+  [
+   "29/01/2027",
+   78
+  ],
+  [
+   "12/02/2027",
+   82
+  ],
+  [
+   "26/02/2027",
+   86
+  ],
+  [
+   "12/03/2027",
+   90
+  ],
+  [
+   "26/03/2027",
+   94
+  ],
+  [
+   "09/04/2027",
+   97
+  ],
+  [
+   "23/04/2027",
+   99
+  ],
+  [
+   "07/05/2027",
+   100
+  ]
+ ],
+ "etapas": [
+  [
+   "Preparação do terreno e canteiro",
+   "01/06/2026",
+   "05/06/2026",
+   100,
+   [
+    [
+     "Limpeza do terreno",
+     "01/06",
+     "01/06",
+     "c",
+     "",
+     "01/06",
+     "01/06",
+     ""
+    ],
+    [
+     "Barraco de apoio e depósito",
+     "02/06",
+     "02/06",
+     "c",
+     "",
+     "02/06",
+     "02/06",
+     ""
+    ],
+    [
+     "Ligações provisórias de luz e água",
+     "03/06",
+     "03/06",
+     "c",
+     "",
+     "02/06",
+     "03/06",
+     ""
+    ],
+    [
+     "Gabarito e marcação da obra",
+     "04/06",
+     "05/06",
+     "c",
+     "150 m²",
+     "04/06",
+     "03/06",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Fundações",
+   "08/06/2026",
+   "03/07/2026",
+   100,
+   [
+    [
+     "Escavação e concretagem das estacas",
+     "08/06",
+     "12/06",
+     "c",
+     "32 un",
+     "08/06",
+     "12/06",
+     "Terreno firme: estacas prontas um dia antes"
+    ],
+    [
+     "Formas e ferragem das vigas de fundação",
+     "15/06",
+     "24/06",
+     "c",
+     "78 m",
+     "14/06",
+     "24/06",
+     ""
+    ],
+    [
+     "Concretagem das vigas de fundação",
+     "25/06",
+     "25/06",
+     "c",
+     "78 m",
+     "25/06",
+     "25/06",
+     ""
+    ],
+    [
+     "Impermeabilização das vigas",
+     "29/06",
+     "30/06",
+     "c",
+     "78 m",
+     "29/06",
+     "28/06",
+     ""
+    ],
+    [
+     "Aterro e contrapiso",
+     "01/07",
+     "03/07",
+     "c",
+     "95 m²",
+     "30/06",
+     "03/07",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Estrutura e paredes do térreo",
+   "06/07/2026",
+   "14/08/2026",
+   100,
+   [
+    [
+     "Alvenaria do térreo",
+     "06/07",
+     "31/07",
+     "c",
+     "210 m²",
+     "06/07",
+     "31/07",
+     ""
+    ],
+    [
+     "Pilares e vergas",
+     "13/07",
+     "05/08",
+     "c",
+     "18 un",
+     "13/07",
+     "05/08",
+     ""
+    ],
+    [
+     "Vigas de respaldo",
+     "03/08",
+     "14/08",
+     "c",
+     "64 m",
+     "02/08",
+     "12/08",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Laje do 2º piso",
+   "17/08/2026",
+   "04/09/2026",
+   100,
+   [
+    [
+     "Montagem da laje e escoramento",
+     "17/08",
+     "26/08",
+     "c",
+     "92 m²",
+     "17/08",
+     "26/08",
+     ""
+    ],
+    [
+     "Concretagem da laje",
+     "28/08",
+     "28/08",
+     "c",
+     "92 m²",
+     "28/08",
+     "28/08",
+     "Concretagem com bomba, sem atraso"
+    ],
+    [
+     "Beirais e balanços",
+     "31/08",
+     "04/09",
+     "c",
+     "24 m",
+     "30/08",
+     "04/09",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Paredes do 2º piso e cobertura",
+   "08/09/2026",
+   "16/10/2026",
+   100,
+   [
+    [
+     "Alvenaria do 2º piso",
+     "08/09",
+     "30/09",
+     "c",
+     "185 m²",
+     "08/09",
+     "28/09",
+     ""
+    ],
+    [
+     "Laje de cobertura",
+     "01/10",
+     "09/10",
+     "c",
+     "88 m²",
+     "01/10",
+     "09/10",
+     ""
+    ],
+    [
+     "Platibandas e impermeabilização",
+     "13/10",
+     "16/10",
+     "c",
+     "40 m",
+     "12/10",
+     "16/10",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Instalações de água, esgoto e luz",
+   "14/09/2026",
+   "13/11/2026",
+   100,
+   [
+    [
+     "Tubulações de água e esgoto",
+     "14/09",
+     "30/10",
+     "c",
+     "",
+     "14/09",
+     "30/10",
+     ""
+    ],
+    [
+     "Eletrodutos e caixas de luz",
+     "21/09",
+     "06/11",
+     "c",
+     "",
+     "21/09",
+     "04/11",
+     ""
+    ],
+    [
+     "Teste de estanqueidade",
+     "12/11",
+     "13/11",
+     "c",
+     "",
+     "11/11",
+     "13/11",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Reboco",
+   "19/10/2026",
+   "11/12/2026",
+   78,
+   [
+    [
+     "Reboco interno",
+     "19/10",
+     "20/11",
+     "c",
+     "640 m²",
+     "19/10",
+     "20/11",
+     ""
+    ],
+    [
+     "Reboco externo da fachada",
+     "09/11",
+     "11/12",
+     "a",
+     "310 m²",
+     "04/11",
+     "",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Contrapiso e impermeabilização",
+   "16/11/2026",
+   "04/12/2026",
+   67,
+   [
+    [
+     "Contrapiso do 2º piso",
+     "16/11",
+     "20/11",
+     "c",
+     "88 m²",
+     "15/11",
+     "18/11",
+     ""
+    ],
+    [
+     "Impermeabilização dos banheiros",
+     "23/11",
+     "24/11",
+     "c",
+     "14 m²",
+     "23/11",
+     "24/11",
+     ""
+    ],
+    [
+     "Impermeabilização da sacada",
+     "02/12",
+     "04/12",
+     "n",
+     "9 m²",
+     "",
+     "",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Revestimentos",
+   "23/11/2026",
+   "05/02/2027",
+   8,
+   [
+    [
+     "Porcelanato dos banheiros",
+     "23/11",
+     "11/12",
+     "a",
+     "62 m²",
+     "25/11",
+     "",
+     ""
+    ],
+    [
+     "Área gourmet e churrasqueira",
+     "07/12",
+     "18/12",
+     "n",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Piso da casa",
+     "04/01",
+     "29/01",
+     "n",
+     "150 m²",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Rodapés e soleiras",
+     "01/02",
+     "05/02",
+     "n",
+     "120 m",
+     "",
+     "",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Esquadrias e acabamentos",
+   "08/02/2027",
+   "26/03/2027",
+   0,
+   [
+    [
+     "Colocação de portas e janelas",
+     "08/02",
+     "19/02",
+     "n",
+     "24 un",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Louças e metais",
+     "01/03",
+     "12/03",
+     "n",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Pintura interna e externa",
+     "22/02",
+     "26/03",
+     "n",
+     "950 m²",
+     "",
+     "",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Serviços externos",
+   "29/03/2027",
+   "23/04/2027",
+   0,
+   [
+    [
+     "Muro e portão",
+     "29/03",
+     "09/04",
+     "n",
+     "38 m",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Calçadas e garagem",
+     "12/04",
+     "23/04",
+     "n",
+     "60 m²",
+     "",
+     "",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Limpeza e entrega",
+   "26/04/2027",
+   "30/04/2027",
+   0,
+   [
+    [
+     "Limpeza final",
+     "26/04",
+     "28/04",
+     "n",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Vistoria com a família e entrega das chaves",
+     "30/04",
+     "30/04",
+     "n",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  ]
+ ],
+ "prox": [
+  [
+   "Impermeabilização da sacada",
+   "02/12"
+  ],
+  [
+   "Área gourmet e churrasqueira",
+   "07/12"
+  ],
+  [
+   "Piso da casa",
+   "04/01"
+  ],
+  [
+   "Rodapés e soleiras",
+   "01/02"
+  ],
+  [
+   "Colocação de portas e janelas",
+   "08/02"
+  ],
+  [
+   "Pintura interna e externa",
+   "22/02"
+  ]
+ ],
+ "mats": [
+  [
+   "Contrapiso e impermeabilização",
+   [
+    [
+     "Cimento",
+     "saco",
+     40,
+     40
+    ],
+    [
+     "Areia média",
+     "m³",
+     6,
+     6
+    ],
+    [
+     "Impermeabilizante flexível",
+     "balde",
+     6,
+     6
+    ],
+    [
+     "Tela de reforço",
+     "m",
+     20,
+     20
+    ]
+   ]
+  ],
+  [
+   "Revestimentos",
+   [
+    [
+     "Porcelanato 90 × 90 (banheiros)",
+     "m²",
+     62,
+     62
+    ],
+    [
+     "Porcelanato ripado (suíte)",
+     "m²",
+     8,
+     8
+    ],
+    [
+     "Argamassa AC-III",
+     "saco",
+     45,
+     30
+    ],
+    [
+     "Rejunte epóxi",
+     "kg",
+     12,
+     12
+    ],
+    [
+     "Niveladores",
+     "un",
+     400,
+     400
+    ],
+    [
+     "Ralo linear",
+     "un",
+     2,
+     2
+    ],
+    [
+     "Piso da casa 120 × 120",
+     "m²",
+     165,
+     0
+    ],
+    [
+     "Rodapé",
+     "m",
+     120,
+     0
+    ]
+   ]
+  ],
+  [
+   "Esquadrias e acabamentos",
+   [
+    [
+     "Massa corrida",
+     "lata",
+     30,
+     0
+    ],
+    [
+     "Tinta acrílica",
+     "lata",
+     28,
+     0
+    ],
+    [
+     "Selador",
+     "lata",
+     8,
+     0
+    ]
+   ]
+  ]
+ ],
+ "extras": [
+  [
+   "Argamassa AC-III",
+   15,
+   "saco",
+   "enc",
+   "",
+   "A mais para o porcelanato grande (pede dupla colagem)"
+  ],
+  [
+   "Ralo linear",
+   1,
+   "un",
+   "ok",
+   "27/11",
+   "Troca do ralo comum do box da suíte, pedido da família"
+  ]
+ ],
+ "entradas": [
+  [
+   "23/11",
+   "Seg",
+   "Porcelanato dos banheiros (62 m²) e 30 sacos de argamassa"
+  ],
+  [
+   "25/11",
+   "Qua",
+   "Niveladores, cunhas e rejunte"
+  ],
+  [
+   "27/11",
+   "Sex",
+   "Porcelanato da parede da suíte e 2 ralos lineares"
+  ]
+ ],
+ "dias": [
+  [
+   "23/11",
+   "Seg",
+   "Impermeabilização dos dois banheiros feita e testada com água. Reboco da fachada seguiu pelo lado direito.",
+   "Chegou o porcelanato dos banheiros e a argamassa.",
+   ""
+  ],
+  [
+   "24/11",
+   "Ter",
+   "Teste de água dos banheiros aprovado, sem vazamento. Reboco da fachada na parede da frente.",
+   "",
+   ""
+  ],
+  [
+   "25/11",
+   "Qua",
+   "Começou o porcelanato do banheiro social, com niveladores para as peças ficarem perfeitamente alinhadas.",
+   "Chegaram os niveladores e o rejunte.",
+   ""
+  ],
+  [
+   "26/11",
+   "Qui",
+   "Paredes do banheiro social quase prontas. Reboco da fachada chegou à parte de cima.",
+   "",
+   "Chuva à tarde: equipe da fachada passou para o banheiro."
+  ],
+  [
+   "27/11",
+   "Sex",
+   "Começou a parede de destaque da suíte (porcelanato verde ripado). Fachada da frente rebocada.",
+   "Chegou o porcelanato da suíte.",
+   ""
+  ],
+  [
+   "30/11",
+   "Seg",
+   "Piso do banheiro social pronto. Reboco da lateral esquerda começou.",
+   "",
+   ""
+  ]
+ ],
+ "vales": [
+  [
+   "05/06/2026",
+   12000,
+   1
+  ],
+  [
+   "19/06/2026",
+   8000,
+   1
+  ],
+  [
+   "03/07/2026",
+   8000,
+   1
+  ],
+  [
+   "17/07/2026",
+   8000,
+   1
+  ],
+  [
+   "31/07/2026",
+   8000,
+   1
+  ],
+  [
+   "14/08/2026",
+   8000,
+   1
+  ],
+  [
+   "28/08/2026",
+   8000,
+   1
+  ],
+  [
+   "11/09/2026",
+   8000,
+   1
+  ],
+  [
+   "25/09/2026",
+   8000,
+   1
+  ],
+  [
+   "09/10/2026",
+   8000,
+   1
+  ],
+  [
+   "23/10/2026",
+   8000,
+   1
+  ],
+  [
+   "06/11/2026",
+   8000,
+   1
+  ],
+  [
+   "20/11/2026",
+   8000,
+   1
+  ],
+  [
+   "04/12/2026",
+   8000,
+   0
+  ],
+  [
+   "18/12/2026",
+   8000,
+   0
+  ],
+  [
+   "01/01/2027",
+   8000,
+   0
+  ],
+  [
+   "15/01/2027",
+   8000,
+   0
+  ],
+  [
+   "29/01/2027",
+   8000,
+   0
+  ],
+  [
+   "12/02/2027",
+   8000,
+   0
+  ],
+  [
+   "26/02/2027",
+   12000,
+   0
+  ]
+ ],
+ "docs": [
+  {
+   "nome": "Fachada (projeto)",
+   "tipo": "imagem",
+   "url": "fotos/entregue-frente.jpg",
+   "obs": "Como a casa vai ficar"
+  },
+  {
+   "nome": "Vista de cima (projeto)",
+   "tipo": "imagem",
+   "url": "fotos/entregue-drone.jpg",
+   "obs": ""
+  }
+ ],
+ "extras_serv": [
+  {
+   "data": "18/11",
+   "servico": "Nicho iluminado no box da suíte",
+   "valor": 650,
+   "sit": "combinado"
+  },
+  {
+   "data": "06/10",
+   "servico": "Tomadas extras na área gourmet",
+   "valor": 380,
+   "sit": "pago"
+  }
+ ],
+ "notas": []
+}

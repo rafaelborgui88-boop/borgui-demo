@@ -1,0 +1,9 @@
+/*
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+/index.html
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+/dados.json
+  Cache-Control: no-cache

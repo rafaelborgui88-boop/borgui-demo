@@ -8,8 +8,8 @@
   "entrega": "30/04/2027"
  },
  "avanco": {
-  "real": 58,
-  "previsto": 56,
+  "real": 60,
+  "previsto": 57,
   "prontos": 24,
   "total": 37
  },
@@ -34,20 +34,68 @@
  ],
  "fotos": [
   {
-   "url": "fotos/beiral-laje.jpg",
-   "legenda": "Beirais da laje e reboco do 2º piso",
+   "url": "fotos/01-gabarito.jpg",
+   "legenda": "Marcação da casa no terreno",
+   "data": "05/06",
+   "etapa": "Preparação do terreno e canteiro"
+  },
+  {
+   "url": "fotos/02-fundacao.jpg",
+   "legenda": "Fundação concretada, com o ferro dos pilares",
+   "data": "11/06",
+   "etapa": "Fundações"
+  },
+  {
+   "url": "fotos/03-vigas.jpg",
+   "legenda": "Formas das vigas de fundação",
+   "data": "22/06",
+   "etapa": "Fundações"
+  },
+  {
+   "url": "fotos/04-paredes-terreo.jpg",
+   "legenda": "Paredes e pilares do térreo de pé",
+   "data": "12/08",
+   "etapa": "Estrutura e paredes do térreo"
+  },
+  {
+   "url": "fotos/05-laje-ferragem.jpg",
+   "legenda": "Ferragem e passagem da luz antes do concreto",
+   "data": "26/08",
+   "etapa": "Laje do 2º piso"
+  },
+  {
+   "url": "fotos/06-laje-pronta.jpg",
+   "legenda": "Laje concretada, vista por baixo",
    "data": "04/09",
    "etapa": "Laje do 2º piso"
   },
   {
-   "url": "fotos/a-reboco-fachada.jpg",
-   "legenda": "Reboco da fachada e plaquetas de tijolo",
-   "data": "20/11",
+   "url": "fotos/07-paredes-2piso.jpg",
+   "legenda": "Paredes do 2º piso e a escada",
+   "data": "25/09",
+   "etapa": "Paredes do 2º piso e cobertura"
+  },
+  {
+   "url": "fotos/08-laje-cobertura.jpg",
+   "legenda": "Laje de cobertura pronta para receber o concreto",
+   "data": "08/10",
+   "etapa": "Paredes do 2º piso e cobertura"
+  },
+  {
+   "url": "fotos/09-reboco-interno.jpg",
+   "legenda": "Reboco interno, com as caixas de luz no lugar",
+   "data": "12/11",
    "etapa": "Reboco"
   },
   {
-   "url": "fotos/banheiro-porcelanato.jpg",
-   "legenda": "Porcelanato grande no banheiro social, com niveladores",
+   "url": "fotos/10-reboco-fachada.jpg",
+   "legenda": "Reboco da fachada, lado direito",
+   "data": "24/11",
+   "etapa": "Reboco"
+  },
+  {
+   "url": "fotos/11-banheiro-social.jpg",
+   "legenda": "Porcelanato do banheiro social, com niveladores",
    "data": "26/11",
    "etapa": "Revestimentos"
   },
@@ -55,12 +103,6 @@
    "url": "fotos/banheiro-porcelanato-verde.jpg",
    "legenda": "Parede de destaque no banheiro da suíte",
    "data": "27/11",
-   "etapa": "Revestimentos"
-  },
-  {
-   "url": "fotos/area-gourmet.jpg",
-   "legenda": "Exemplo do que vem: área gourmet com tijolo à vista",
-   "data": "30/11",
    "etapa": "Revestimentos"
   }
  ],
@@ -133,7 +175,8 @@
   ],
   [
    "04/12/2026",
-   57
+   57,
+   60
   ],
   [
    "18/12/2026",
@@ -224,7 +267,7 @@
      "c",
      "150 m²",
      "04/06",
-     "03/06",
+     "05/06",
      ""
     ]
    ]
@@ -242,7 +285,7 @@
      "c",
      "32 un",
      "08/06",
-     "12/06",
+     "11/06",
      "Terreno firme: estacas prontas um dia antes"
     ],
     [
@@ -251,7 +294,7 @@
      "24/06",
      "c",
      "78 m",
-     "14/06",
+     "15/06",
      "24/06",
      ""
     ],
@@ -272,7 +315,7 @@
      "c",
      "78 m",
      "29/06",
-     "28/06",
+     "30/06",
      ""
     ],
     [
@@ -319,7 +362,7 @@
      "14/08",
      "c",
      "64 m",
-     "02/08",
+     "03/08",
      "12/08",
      ""
     ]
@@ -357,7 +400,7 @@
      "04/09",
      "c",
      "24 m",
-     "30/08",
+     "31/08",
      "04/09",
      ""
     ]
@@ -395,7 +438,7 @@
      "16/10",
      "c",
      "40 m",
-     "12/10",
+     "13/10",
      "16/10",
      ""
     ]
@@ -470,7 +513,7 @@
   [
    "Contrapiso e impermeabilização",
    "16/11/2026",
-   "04/12/2026",
+   "09/12/2026",
    67,
    [
     [
@@ -479,7 +522,7 @@
      "20/11",
      "c",
      "88 m²",
-     "15/11",
+     "16/11",
      "18/11",
      ""
     ],
@@ -495,8 +538,8 @@
     ],
     [
      "Impermeabilização da sacada",
-     "02/12",
-     "04/12",
+     "07/12",
+     "09/12",
      "n",
      "9 m²",
      "",
@@ -523,8 +566,8 @@
     ],
     [
      "Área gourmet e churrasqueira",
-     "07/12",
-     "18/12",
+     "14/12",
+     "23/12",
      "n",
      "",
      "",
@@ -651,11 +694,11 @@
  "prox": [
   [
    "Impermeabilização da sacada",
-   "02/12"
+   "07/12"
   ],
   [
    "Área gourmet e churrasqueira",
-   "07/12"
+   "14/12"
   ],
   [
    "Piso da casa",
@@ -964,13 +1007,13 @@
  ],
  "docs": [
   {
-   "nome": "Fachada (projeto)",
+   "nome": "Casa entregue pela Borgui (exemplo)",
    "tipo": "imagem",
    "url": "fotos/entregue-frente.jpg",
-   "obs": "Como a casa vai ficar"
+   "obs": ""
   },
   {
-   "nome": "Vista de cima (projeto)",
+   "nome": "A mesma casa, vista de cima",
    "tipo": "imagem",
    "url": "fotos/entregue-drone.jpg",
    "obs": ""
@@ -990,5 +1033,35 @@
    "sit": "pago"
   }
  ],
- "notas": []
+ "notas": [],
+ "dias_prox": [
+  [
+   "01/12",
+   "Ter",
+   "Paredes do banheiro da suíte com o porcelanato quase todo assentado. Reboco da lateral esquerda na metade.",
+   "",
+   ""
+  ],
+  [
+   "02/12",
+   "Qua",
+   "Banheiro da suíte: recortes dos pontos de água e do ralo. Reboco da lateral esquerda chegou à parte de cima.",
+   "",
+   ""
+  ],
+  [
+   "03/12",
+   "Qui",
+   "Piso do banheiro da suíte começou. Reboco externo passou para os fundos da casa.",
+   "",
+   ""
+  ],
+  [
+   "04/12",
+   "Sex",
+   "Piso do banheiro da suíte pronto. Reboco dos fundos na metade e obra limpa para o fim de semana.",
+   "",
+   ""
+  ]
+ ]
 }

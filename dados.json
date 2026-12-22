@@ -1021,16 +1021,26 @@
  ],
  "extras_serv": [
   {
-   "data": "18/11",
-   "servico": "Nicho iluminado no box da suíte",
-   "valor": 650,
-   "sit": "combinado"
-  },
-  {
+   "n": 1,
    "data": "06/10",
    "servico": "Tomadas extras na área gourmet",
    "valor": 380,
    "sit": "pago"
+  },
+  {
+   "n": 2,
+   "data": "18/11",
+   "servico": "Nicho iluminado no box da suíte",
+   "valor": 650,
+   "sit": "aprovado",
+   "aprovado": "19/11"
+  },
+  {
+   "n": 3,
+   "data": "30/11",
+   "servico": "Calçada na lateral da casa",
+   "valor": 1200,
+   "sit": "aguardando"
   }
  ],
  "notas": [],
